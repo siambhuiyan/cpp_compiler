@@ -1,0 +1,3 @@
+/home/siam/Compiler/cpp_compiler/oxygen/build/CMakeFiles/oxygen.dir
+/home/siam/Compiler/cpp_compiler/oxygen/build/CMakeFiles/edit_cache.dir
+/home/siam/Compiler/cpp_compiler/oxygen/build/CMakeFiles/rebuild_cache.dir
